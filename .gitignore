@@ -1,0 +1,5 @@
+# Ignore all files inside any volumes directory
+**/volumes/**
+
+# But keep the volumes folder itself (optional, if you want it in git)
+!**/volumes/.gitkeep
