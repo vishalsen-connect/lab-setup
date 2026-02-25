@@ -40,40 +40,26 @@ devops-lab/
 - Bash shell (Linux/macOS/WSL on Windows)
 
 Verify installation:
-
+```
 docker --version  
 docker compose version  
 kubectl version --client  
 kind version  
-
----
-
-# 💻 Recommended System Specs
-
-Mac Mini (16GB RAM) → Recommended for Kubernetes tools  
-Windows (8GB RAM) → Recommended for lightweight Docker tools only  
-
-Minimum RAM:
-- Basic Docker tool: 2GB free
-- GitLab: 4GB
-- SonarQube: 3GB
-- Kubeflow: 8GB+ recommended
-- AWX: 4GB+
-
+```
 ---
 
 # ⚙️ CLI Usage
 
 All tools are managed using:
-
+```bash
 ./cli.sh
-
+```
 ---
 
 ## 🐳 Docker-Based Tools
 
 Start:
-
+```bash
 ./cli.sh up jenkins  
 ./cli.sh up gitlab  
 ./cli.sh up sonarqube  
@@ -85,11 +71,11 @@ Start:
 ./cli.sh up redis  
 ./cli.sh up trivy  
 ./cli.sh up bamboo  
-
+```
 Stop:
-
+```bash
 ./cli.sh down jenkins  
-
+```
 ---
 
 ## ☸️ Kubernetes-Based Tools
@@ -99,20 +85,24 @@ When running a K8s tool:
 - Uses kind-config.yaml
 
 Start:
-
+```bash
 ./cli.sh up argocd  
 ./cli.sh up tekton  
 ./cli.sh up kubeflow  
 ./cli.sh up awx  
-
+```
 Stop:
-
+```bash
 ./cli.sh down argocd  
-
+```
 Delete cluster:
-
+```bash
 ./cli.sh kind-delete  
-
+```
+Check status:
+```bash
+./cli.sh status
+```
 ---
 
 # 🌐 Default URLs & Credentials
