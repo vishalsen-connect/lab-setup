@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  airflow:
+    image: apache/airflow:2.9.0
+    ports:
+      - "8082:8080"
+    volumes:
+      - ./volumes/dags:/opt/airflow/dags
+      - ./volumes/logs:/opt/airflow/logs
+    command: standalone

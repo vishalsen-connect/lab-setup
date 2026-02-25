@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  sonarqube:
+    image: sonarqube:community
+    ports:
+      - "9000:9000"
+    volumes:
+      - ./volumes/data:/opt/sonarqube/data

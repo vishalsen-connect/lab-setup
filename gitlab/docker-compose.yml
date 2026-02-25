@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  gitlab:
+    image: gitlab/gitlab-ce:latest
+    ports:
+      - "8081:80"
+    volumes:
+      - ./volumes/config:/etc/gitlab

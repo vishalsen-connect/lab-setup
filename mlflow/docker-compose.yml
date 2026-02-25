@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:latest
+    command: mlflow server --host 0.0.0.0 --port 5001
+    ports:
+      - "5001:5001"
+    volumes:
+      - ./volumes/mlflow:/mlflow

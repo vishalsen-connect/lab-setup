@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  bamboo:
+    image: atlassian/bamboo:latest
+    ports:
+      - "8085:8085"
+    volumes:
+      - ./volumes:/var/atlassian/application-data/bamboo

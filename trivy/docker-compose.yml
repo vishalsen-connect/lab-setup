@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  trivy:
+    image: aquasec/trivy
+    entrypoint: ["sleep","infinity"]
+    volumes:
+      - ./volumes:/root/.cache
